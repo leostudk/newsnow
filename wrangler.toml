@@ -7,3 +7,8 @@ binding = "NEWSNOW_DB"
 database_name = "newsnow"
 database_id = "8b2cf37f-aa7d-41b4-92be-fe1d95d74424"
 # trigger rebuild for env vars
+
+[vars]
+G_CLIENT_ID = "Ov23liNq4HPz9gB2xnkO"
+INIT_TABLE = "true"
+ENABLE_CACHE = "true"
