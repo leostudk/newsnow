@@ -10,5 +10,5 @@ database_id = "8b2cf37f-aa7d-41b4-92be-fe1d95d74424"
 
 [vars]
 G_CLIENT_ID = "Ov23liNq4HPz9gB2xnkO"
-INIT_TABLE = "true"
+INIT_TABLE = "false"
 ENABLE_CACHE = "true"
