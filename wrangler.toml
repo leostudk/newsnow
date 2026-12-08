@@ -6,3 +6,4 @@ compatibility_date = "2024-10-03"
 binding = "NEWSNOW_DB"
 database_name = "newsnow"
 database_id = "8b2cf37f-aa7d-41b4-92be-fe1d95d74424"
+# trigger rebuild for env vars
